@@ -1,0 +1,9 @@
+*.pbix
+*.pbit
+*.pyc
+__pycache__/
+.env
+env/
+venv/
+.vscode/
+.idea/
